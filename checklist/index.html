@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="v-split">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identity Verification Checklist for KYC Onboarding Teams</title>
+<meta name="description" content="My working checklist for rolling out FaceOnLive: document checks, liveness, face match, AML screening and when to send a case to manual review.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="BALAESHWAR">
+<link rel="canonical" href="https://balaeshwar.github.io/checklist/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FaceOnLive">
+<meta property="og:title" content="Identity Verification Checklist for KYC Onboarding Teams">
+<meta property="og:description" content="My working checklist for rolling out FaceOnLive: document checks, liveness, face match, AML screening and when to send a case to manual review.">
+<meta property="og:url" content="https://balaeshwar.github.io/checklist/">
+<meta property="og:image" content="/assets/og-checklist.svg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://balaeshwar.github.io/#site", "name": "FaceOnLive notes", "url": "https://balaeshwar.github.io/checklist/", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "/"}, {"@type": "ListItem", "position": 2, "name": "Checklist", "item": "/checklist/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which documents can FaceOnLive check?", "acceptedAnswer": {"@type": "Answer", "text": "Passports, national ID cards, driver licences and residence permits. Very old documents are a weak spot, so plan to review those by hand."}}, {"@type": "Question", "name": "Does automated checking replace manual review?", "acceptedAnswer": {"@type": "Answer", "text": "No. Glare, cropped photos, poor lighting, old documents and identical twins can all cause trouble, so keep a person in the loop for unclear cases."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>FaceOnLive notes</span></a>
+<nav class="top" aria-label="Pages"><a href="/">Start</a><a href="/how-it-works/">How it works</a><a href="/checklist/" aria-current="page">Checklist</a><a href="/faq/">FAQ</a></nav>
+<button class="theme" type="button" aria-label="Toggle colour theme">◐</button>
+</div></header>
+<div class="hero"><div class="wrap">
+<h1>A Practical Checklist for Verifying Customers With a Selfie and ID</h1>
+<p class="lead">These are my notes on what to check before and after switching on FaceOnLive for remote KYC. The order follows the user's path: capture, document, liveness, face match, screening, then review.</p>
+<p><a class="cta" href="https://faceonlive.com/?utm_source=github&utm_medium=pages&utm_campaign=BALAESHWAR">Start a test verification</a>
+<a class="cta secondary" href="/how-it-works/">See how it works</a></p>
+<div class="aside"><strong>Quick check</strong><ul class="trust"><li>Handles passports, national IDs, driver licences and residence permits</li><li>Liveness check rejects a photo of a photo and screen replays</li><li>Manual review stays in the loop for the hard cases</li></ul></div>
+</div></div>
+<main id="main"><section class="block"><div class="wrap"><nav class="toc" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#s0">Capture comes first</a></li><li><a href="#s1">Liveness and face match</a></li><li><a href="#s2">Screening and manual review</a></li></ol></nav><h2 id="s0">Capture comes first</h2><p>Most failures I expect to see start with a bad photo, not a bad system. Glare, cropped corners and poor lighting are the usual causes.</p><p>Put short instructions on the capture screen and let people retake the shot. A retry costs a few seconds, while a rejected customer may never come back.</p></div></section><section class="block"><div class="wrap"><h2 id="s1">Liveness and face match</h2><p>Liveness is there to stop a photo of a photo or a replay on a screen. Test it yourself with those exact tricks before launch.</p><p>Face match compares the selfie with the portrait printed on the document. Try it with older ID photos, because people change over the years and the match may be weaker.</p></div></section><section class="block"><div class="wrap"><h2 id="s2">Screening and manual review</h2><p>AML, PEP and sanctions screening belongs in the same onboarding flow, so a customer is not approved before the checks finish. Keep a note of which result blocks an account and which only needs a second look.</p><p>Automation will not catch everything. Very old documents, bad photos and identical twins are the cases I would always send to a person.</p></div></section><section class="block"><div class="wrap"><h2>Before you trust a result</h2><ul class="check"><li>List which document types you will accept in each country</li><li>Decide whether to use the API or the SDK for web and mobile</li><li>Test capture on a cheap phone in a dim room</li><li>Add on-screen tips to avoid glare and cropped edges</li><li>Confirm the full document, all four corners, is in frame</li><li>Run a printed photo and a screen replay through liveness</li><li>Check the selfie against the document portrait with real test users</li><li>Set the face match threshold and write down why</li><li>Turn on AML, PEP and sanctions screening at onboarding</li><li>Route very old or worn documents to manual review</li><li>Flag possible identical twin cases for a human to look at</li><li>Log every decision with the reason so audits are easy</li></ul></div></section><section class="block"><div class="wrap"><h2>Questions</h2><details><summary>Which documents can FaceOnLive check?</summary><p>Passports, national ID cards, driver licences and residence permits. Very old documents are a weak spot, so plan to review those by hand.</p></details><details><summary>Does automated checking replace manual review?</summary><p>No. Glare, cropped photos, poor lighting, old documents and identical twins can all cause trouble, so keep a person in the loop for unclear cases.</p></details></div></section>
+<section class="block"><div class="wrap"><h2>Keep reading</h2><div class="next">
+<a href="/">Start<span>the process</span></a><a href="/how-it-works/">How it works<span>the full workflow</span></a><a href="/faq/">FAQ<span>common questions</span></a>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<p>Notes kept by BALAESHWAR. Tool: <a href="https://faceonlive.com">faceonlive.com</a></p>
+<p><a href="/">Start</a> · <a href="/how-it-works/">How it works</a> ·
+<a href="/checklist/">Checklist</a> · <a href="/faq/">FAQ</a></p>
+</div></footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
